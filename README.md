@@ -1,3 +1,5 @@
+
+
 # NUIX-Studio (Rooms)
 
 Create AIoT environments in VR, no programming knowledge needed!
@@ -21,6 +23,6 @@ NUIX-Studio is a Unity project that provides a toolkit for prototyping IoT inter
 | :--- | :--- |
 
 ## Setup
-Install Unity and import this repository as a project. Select /NUIX-Rooms folder and add the Main scene (and Examples/) to build scenes, then click patch and run (to build it into your Oculus), or click on play button, if you are using Oculus link.
+Install Unity and import this repository as a project. Select the Assets/NUIX-Rooms folder and add the Main scene (and Examples/) to build scenes, then click patch and run (to build it into your Oculus), or click on play button, if you are using Oculus link.
 
-To create custom scenes, you can use tools, which are available at /NUIX-Rooms folder, and you can add your own tools (see the examples in the code comments). 
+To create custom scenes, you can use tools, which are available at /NUIX-Rooms folder, and you can add your own tools (see the examples in the code comments).
